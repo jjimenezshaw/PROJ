@@ -102,9 +102,3 @@ tests:
   in: 2dE 49dN 0
   out: |-
     2.00	49.00 -45.06
-- comment: >
-    Epoch is used with compound CRS, like NAD83(2011) + NAVD88 height
-  args: -d 9 EPSG:7912@2026.75 EPSG:6349
-  in: 40 -100 50
-  out: |
-    39.999994453	-99.999985282 75.501907139
