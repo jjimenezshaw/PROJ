@@ -283,15 +283,14 @@ void PROJBasedOperation::_exportToPROJString(
         else if (targetYear > 0 && sourceYear == 0)
             sourceYear = targetYear;
 
-        if (inverse_) {
-            formatter->startInversion();
-        }
-
         if (sourceYear > 0) {
             formatter->addStep("set");
             formatter->addParam("v_4", sourceYear);
         }
 
+        if (inverse_) {
+            formatter->startInversion();
+        }
         projStringExportable_->_exportToPROJString(formatter);
         if (inverse_) {
             formatter->stopInversion();
